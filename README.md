@@ -1,69 +1,146 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0f766e,100:2BC997&height=230&section=header&text=Aftab%20Hussain&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=I%20build%20ERP%20%26%20POS%20systems%20businesses%20actually%20run%20on&descSize=18&descColor=e6fff7&descAlignY=60" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=2BC997&center=true&vCenter=true&width=720&lines=POS+%E2%80%A2+ERP+%E2%80%A2+HIMS+%E2%80%A2+CRM+%E2%80%A2+Inventory+%E2%80%A2+Reporting;Multi-tenant+SaaS+with+offline+sync;Thermal+printing+%7C+Biometric+attendance+%7C+PDF+engines;3%2B+years+shipping+real+business+software" alt="Typing SVG" />
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=aftabhussainshar&label=Profile%20Views&color=2BC997&style=for-the-badge&labelColor=0d1117)
-![Location](https://img.shields.io/badge/Sukkur%2C%20Pakistan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=2BC997)
-![Status](https://img.shields.io/badge/Open%20for%20Projects-2BC997?style=for-the-badge&logo=statuspage&logoColor=0d1117)
-
-</div>
+<img src="./assets/banner.svg" alt="Aftab Hussain - ERP and POS software for real businesses" width="100%" />
 
 <br/>
 
-<div align="center">
+![Profile Views](https://komarev.com/ghpvc/?username=aftabhussainshar&label=Profile%20Views&color=2BC997&style=for-the-badge&labelColor=0d1117)
+![Location](https://img.shields.io/badge/Sukkur%2C%20Pakistan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=2BC997)
+![Status](https://img.shields.io/badge/Open%20for%20Projects-2BC997?style=for-the-badge&logoColor=0d1117)
 
-### 💼 Web Developer &nbsp;•&nbsp; 🐍 Python Specialist &nbsp;•&nbsp; 📊 Data Analyst
+### Web Developer  |  Python Specialist  |  Data Analyst
 
-*Practical, fast, business-ready software, built end to end.*
+**200+ projects built for local clients. Software that saves time, cuts errors and grows with the business.**
 
 </div>
 
 ---
 
-## ⚡ What I Build
+## About
+
+I build SaaS business software: POS, ERP, HIMS, CRM, inventory and reporting. Over 3 years I have delivered **200+ projects for local clients** across retail, restaurants, salons, healthcare, education and government. Every product is built to be **fast, clean and easy to use**, so a shop owner, cashier or manager can learn it in minutes and run their business on it every day.
+
+<div align="center">
+
+| 200+ | 3+ | 1 platform |
+|:---:|:---:|:---:|
+| Projects delivered to local clients | Years of professional experience | Every module works together |
+
+</div>
+
+---
+
+## The Platform
+
+One SaaS product. Many modules. Every module shares the same data, so a sale updates stock, accounts and reports instantly.
+
+```mermaid
+graph LR
+    CORE((SaaS<br/>Platform))
+
+    POS[POS]
+    SALES[Sales]
+    PURCHASE[Purchase]
+    INVENTORY[Inventory]
+    ACCOUNTS[Accounts]
+    CRM[CRM]
+    HRM[HRM]
+    ATT[Attendance]
+    PAYROLL[Payroll]
+    HIMS[HIMS]
+    LAB[Lab and Billing]
+    REST[Restaurant]
+    SALON[Salon]
+    REPORTS[Reports]
+    DASH[Dashboards]
+    PRINT[Print and PDF]
+
+    CORE --- POS
+    CORE --- SALES
+    CORE --- PURCHASE
+    CORE --- INVENTORY
+    CORE --- ACCOUNTS
+    CORE --- CRM
+    CORE --- HRM
+    CORE --- HIMS
+    CORE --- REST
+    CORE --- SALON
+    CORE --- REPORTS
+
+    POS --- SALES
+    POS --- INVENTORY
+    POS --- PRINT
+    SALES --- ACCOUNTS
+    SALES --- CRM
+    PURCHASE --- INVENTORY
+    PURCHASE --- ACCOUNTS
+    INVENTORY --- ACCOUNTS
+    HRM --- ATT
+    HRM --- PAYROLL
+    PAYROLL --- ACCOUNTS
+    HIMS --- LAB
+    LAB --- ACCOUNTS
+    LAB --- PRINT
+    REST --- POS
+    REST --- INVENTORY
+    SALON --- POS
+    SALON --- HRM
+    REPORTS --- DASH
+    REPORTS --- PRINT
+    REPORTS --- SALES
+    REPORTS --- ACCOUNTS
+    DASH --- CRM
+
+    classDef core fill:#2BC997,stroke:#ffffff,color:#0b1220,stroke-width:3px
+    classDef mod fill:#0f3d3a,stroke:#2BC997,color:#ffffff
+    classDef out fill:#0b1220,stroke:#2BC997,color:#2BC997
+    class CORE core
+    class POS,SALES,PURCHASE,INVENTORY,ACCOUNTS,CRM,HRM,ATT,PAYROLL,HIMS,LAB,REST,SALON mod
+    class REPORTS,DASH,PRINT out
+```
+
+---
+
+## What I Deliver
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🧾 POS Systems
-Retail, restaurant & salon POS with shifts, counters, branches, multi-tax, WHT, thermal receipts and offline sync.
+### Point of Sale
+Retail, restaurant and salon POS with shifts, counters, branches, taxes, discounts, thermal receipts and offline mode.
 
 </td>
 <td width="33%" valign="top">
 
-### 🏢 ERP Suites
-Sales, purchase, inventory, accounts, HRM, payroll, duty rosters, leave workflows and catalogue-style reporting.
+### ERP
+Sales, purchase, inventory, accounts, HRM, payroll, duty rosters and leave workflows in one connected system.
 
 </td>
 <td width="33%" valign="top">
 
-### 🏥 Healthcare & Institutions
-HIMS with patient registration, OPD/Emergency, tokens, billing, lab ordering, warehouse & pharmacy slips.
+### Healthcare
+Hospital management with patient registration, OPD and emergency visits, tokens, lab ordering, billing and pharmacy slips.
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 
-### ☁️ Multi-Tenant SaaS
-One codebase, many clients. Auto-provisioned databases per tenant, restaurant storefronts, QR menus, analytics APIs.
+### Reports
+Clean reports with filters, PDF, Excel and print in one click. Custom PDF headers and footers for every client brand.
 
 </td>
 <td width="33%" valign="top">
 
-### 🤖 Automation & Scraping
-Selenium/Scrapy pipelines, biometric device sync, print servers, desktop tools in Tkinter.
+### Dashboards
+Live sales, customers, operations and marketing numbers, so owners see how the business is doing at a glance.
 
 </td>
 <td width="33%" valign="top">
 
-### 📈 Reports & Analytics
-Dashboards, PDF/Excel/print exports, drag-and-drop PDF header/footer designer, Power BI & Pandas insights.
+### Automation
+Biometric attendance sync, web scraping, print servers and desktop tools that remove repetitive manual work.
 
 </td>
 </tr>
@@ -71,83 +148,43 @@ Dashboards, PDF/Excel/print exports, drag-and-drop PDF header/footer designer, P
 
 ---
 
-## 🚀 Featured Systems
+## Featured Systems
 
-| System | What it does | Stack |
-|---|---|---|
-| 🏪 **Multi-Tenant POS / Restaurant Management** | Branches, shifts, counters, offline-first sync, tenant isolation | ![PHP](https://img.shields.io/badge/Yii1-0d1117?style=flat-square&logo=php&logoColor=2BC997) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=2BC997) |
-| 🍔 **Restaurant Ordering SaaS** | Storefront, QR dashboard, email OTP, menu cloning, AI food images, analytics API | ![Django](https://img.shields.io/badge/Django-0d1117?style=flat-square&logo=django&logoColor=2BC997) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=2BC997) |
-| 🏥 **HIMS** | Patient registration, OPD/Emergency visits, token printing, billing | ![PHP](https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php&logoColor=2BC997) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=2BC997) |
-| 💇 **Salon Management** | Appointments, sales, staff commission engine, full reporting suite | ![PHP](https://img.shields.io/badge/Yii1-0d1117?style=flat-square&logo=php&logoColor=2BC997) |
-| 🏛️ **NGO Management System** | Govt-grade registrations, payments, field reports, custom themed admin | ![Laravel](https://img.shields.io/badge/Laravel-0d1117?style=flat-square&logo=laravel&logoColor=2BC997) |
-| 🕒 **HRM & Biometric Attendance** | ZKTeco sync to MySQL, roster-based monthly reports, leave approvals | ![Python](https://img.shields.io/badge/pyzk-0d1117?style=flat-square&logo=python&logoColor=2BC997) |
-| 🖨️ **Thermal Print Server** | Windows ESC/POS receipt server with HTML-to-image rendering | ![Flask](https://img.shields.io/badge/Flask-0d1117?style=flat-square&logo=flask&logoColor=2BC997) ![Tkinter](https://img.shields.io/badge/Tkinter-0d1117?style=flat-square&logo=python&logoColor=2BC997) |
-| 🚗 **eRideUp** | Ride-hailing admin portal, rides & reviews API, moderation | ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-0d1117?style=flat-square&logo=codeigniter&logoColor=2BC997) |
-
----
-
-## 🧠 How My Systems Are Structured
-
-```mermaid
-flowchart LR
-    A[📱 POS Terminal<br/>Offline First] -->|sync| B[(🗄️ Tenant DB)]
-    C[🖥️ Admin Panel] --> B
-    D[🕒 Biometric Devices] -->|pyzk| B
-    B --> E[📊 Reports Engine]
-    E --> F[📄 PDF]
-    E --> G[📑 Excel]
-    E --> H[🧾 Thermal Print]
-    B --> I[📈 Dashboards & APIs]
-    style A fill:#0f766e,color:#fff,stroke:#2BC997
-    style B fill:#0d1117,color:#2BC997,stroke:#2BC997
-    style C fill:#0f766e,color:#fff,stroke:#2BC997
-    style D fill:#0f766e,color:#fff,stroke:#2BC997
-    style E fill:#134e4a,color:#fff,stroke:#2BC997
-    style I fill:#134e4a,color:#fff,stroke:#2BC997
-```
+| System | Impact for the client |
+|---|---|
+| **Restaurant and Retail POS** | Faster billing, branch and shift control, receipts printed in seconds, works even when the internet drops |
+| **Restaurant Ordering SaaS** | Online storefront, QR menu, order analytics and menu setup done in minutes instead of days |
+| **Hospital Management (HIMS)** | Patient registration, visit tokens and billing without paper registers or queues at the desk |
+| **Salon Management** | Appointments, sales and staff commission calculated automatically, no end-of-month disputes |
+| **NGO Management System** | Registrations, payments and field reports for a government department in one place |
+| **HRM and Attendance** | Biometric devices sync automatically, monthly attendance and leave approvals without spreadsheets |
+| **Thermal Print Server** | Reliable receipt printing for POS terminals on Windows |
+| **Ride-hailing Admin Portal** | Rides, reviews and moderation managed from a single admin panel |
 
 ---
 
-## 🛠️ Tech Arsenal
+## Skills
 
 <div align="center">
 
-**Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=2BC997)
 ![PHP](https://img.shields.io/badge/PHP-0d1117?style=for-the-badge&logo=php&logoColor=2BC997)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=2BC997)
 ![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=2BC997)
-![R](https://img.shields.io/badge/R-0d1117?style=for-the-badge&logo=r&logoColor=2BC997)
-
-**Frameworks & Web**<br/>
-![Yii](https://img.shields.io/badge/Yii-0d1117?style=for-the-badge&logo=yii&logoColor=2BC997)
-![Laravel](https://img.shields.io/badge/Laravel-0d1117?style=for-the-badge&logo=laravel&logoColor=2BC997)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-0d1117?style=for-the-badge&logo=codeigniter&logoColor=2BC997)
 ![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=2BC997)
-![Flask](https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=2BC997)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0d1117?style=for-the-badge&logo=bootstrap&logoColor=2BC997)
-![jQuery](https://img.shields.io/badge/jQuery-0d1117?style=for-the-badge&logo=jquery&logoColor=2BC997)
-![WordPress](https://img.shields.io/badge/WordPress-0d1117?style=for-the-badge&logo=wordpress&logoColor=2BC997)
-
-**Data & Automation**<br/>
+![Laravel](https://img.shields.io/badge/Laravel-0d1117?style=for-the-badge&logo=laravel&logoColor=2BC997)
+![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=2BC997)
 ![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=2BC997)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=2BC997)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikit-learn&logoColor=2BC997)
 ![Power BI](https://img.shields.io/badge/Power%20BI-0d1117?style=for-the-badge&logo=power-bi&logoColor=2BC997)
 ![Selenium](https://img.shields.io/badge/Selenium-0d1117?style=for-the-badge&logo=selenium&logoColor=2BC997)
-![Scrapy](https://img.shields.io/badge/Scrapy-0d1117?style=for-the-badge&logo=scrapy&logoColor=2BC997)
-
-**Databases & DevOps**<br/>
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=2BC997)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=2BC997)
 ![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2BC997)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=2BC997)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=2BC997)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -156,30 +193,28 @@ flowchart LR
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=aftabhussainshar&hide_border=true&background=0d1117&stroke=2BC997&ring=2BC997&fire=2BC997&currStreakLabel=2BC997&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=aftabhussainshar&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
-
 </div>
 
 ---
 
-## 💼 Experience
+## Experience
 
-```text
-2023 ─ Now   ● PHP Developer ................................ Mastero Technology, Karachi
-2023 ─ Now   ● Web Scraping & Automation Specialist ......... AESTECH, Karachi
-2022 ─ 2023  ● Web Developer ................................ ICREATIVEZ Technologies, Karachi
-2021 ─ Now   ● Python Freelancer ............................ Fiverr & Upwork
-2019         ● Database Administrator ....................... Shah Abdul Latif University
-```
+| Role | Company | Period |
+|---|---|---|
+| PHP Developer | Mastero Technology, Karachi | Jan 2023 - Present |
+| Web Scraping and Automation Specialist | AESTECH, Karachi | Jun 2023 - Present |
+| Web Developer | ICREATIVEZ Technologies, Karachi | Jun 2022 - Dec 2023 |
+| Python Freelancer | Fiverr and Upwork | Jan 2021 - Present |
+| Database Administrator | Shah Abdul Latif University | Jun 2019 - Nov 2019 |
 
 <details>
-<summary><b>🎓 Education & Certifications</b></summary>
+<summary><b>Education and Certifications</b></summary>
 <br/>
 
 | Credential | Institution | Year |
 |---|---|---|
-| B.Sc. Computer Science | Shah Abdul Latif University Khairpur | 2018 – 2022 |
-| Google Data Analytics Certificate | Google & Coursera | 2022 – 2023 |
+| B.Sc. Computer Science | Shah Abdul Latif University Khairpur | 2018 - 2022 |
+| Google Data Analytics Certificate | Google and Coursera | 2022 - 2023 |
 | WordPress Development Course | IBA Sukkur | 2022 |
 | Certificate in Information Technology | Technocrat, Khairpur | 2019 |
 
@@ -187,36 +222,16 @@ flowchart LR
 
 ---
 
-## 🧬 My Build Philosophy
-
-```yaml
-principles:
-  - Clean, modern UI that clients are proud to show
-  - Fast reports: PDF, Excel and print in one click
-  - Multi-tenant and offline-ready by design
-  - Small-business friendly, enterprise-grade quality
-  - Ship working software, then iterate on real feedback
-currently_learning:
-  - Advanced Data Analytics
-  - Cloud Platforms
-```
-
----
-
-## 🤝 Let's Build Something Impressive
+## Work With Me
 
 <div align="center">
 
-**Need a POS, ERP, HIMS, CRM or custom business system? Let's talk.**
+**Need a POS, ERP, HIMS, CRM or a custom business system? Let's build it.**
 
 <a href="mailto:a03003132335@gmail.com"><img src="https://img.shields.io/badge/Email-2BC997?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
 <a href="https://linkedin.com/in/aftab-hussain-912853245"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=2BC997" /></a>
 <a href="https://twitter.com/aftab_hussains"><img src="https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=twitter&logoColor=2BC997" /></a>
 <a href="https://fb.com/zobairali.pathan"><img src="https://img.shields.io/badge/Facebook-0d1117?style=for-the-badge&logo=facebook&logoColor=2BC997" /></a>
 <a href="https://github.com/aftabhussainshar"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=2BC997" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=110&section=footer" />
 
 </div>
