@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Aftab Hussain - ERP and POS software for real businesses" width="100%" />
+<img src="./banner.svg" alt="Aftab Hussain - ERP and POS software for real businesses" width="100%" />
 
 <br/>
 
